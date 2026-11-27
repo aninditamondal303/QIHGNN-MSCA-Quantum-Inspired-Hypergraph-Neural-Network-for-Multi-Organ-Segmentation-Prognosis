@@ -85,7 +85,7 @@ Per-organ Dice and 95th-percentile Hausdorff distance, only over cases whose dat
 
 ### Results
 
-Segmentation and prognosis: not yet measured. `results/metrics.json` is written by `python -m qihgnn.evaluate`, and the website and API show only what that file contains.
+Held-out test results against the matched baseline are in the "Results (held-out test patients)" table above. `results/metrics.json` is written by `python -m qihgnn.evaluate`, and the website shows only what that file contains.
 
 Verified properties of the design: see `results/verification.json` (9 checks).
 
