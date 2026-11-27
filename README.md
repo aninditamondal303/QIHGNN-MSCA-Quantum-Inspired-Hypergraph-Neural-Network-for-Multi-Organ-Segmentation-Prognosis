@@ -2,6 +2,8 @@
 
 **Medical scan analysis in your browser. Brain MRI, liver CT and cervical cell analysis that runs entirely in your browser. Powered by QIHGNN-MSCA, a 3D hypergraph network for partially supervised multi-organ segmentation and prognosis.**
 
+> **For recruiters:** a solo project from model training to shipped product. I trained 7 PyTorch models with patient-level splits, exported them to ONNX, and they run on-device in a React PWA: 98.4% brain-tumour sensitivity, liver Dice 0.947, 95.5% cell grading, 42 tests and CI/CD. The research model, QIHGNN-MSCA, beats its ablation baseline on held-out patients (brain Dice 0.877 vs 0.419).
+
 **[Open the live app](https://aninditamondal303.github.io/QIHGNN-MSCA-Quantum-Inspired-Hypergraph-Neural-Network-for-Multi-Organ-Segmentation-Prognosis/)** · installable, works offline after the first visit · nothing is ever uploaded
 
 ![TriScan AI home page](docs/images/hero-light.png)
@@ -67,7 +69,7 @@ Attention cost is Σ n² = 66,577 entries per sample against 1.1 × 10¹² for v
 Requirements: Python 3.11 or 3.12, Node.js 20 or newer, Git, VS Code.
 
 ```powershell
-git clone https://github.com/<you>/qihgnn-msca.git
+git clone https://github.com/aninditamondal303/QIHGNN-MSCA-Quantum-Inspired-Hypergraph-Neural-Network-for-Multi-Organ-Segmentation-Prognosis.git qihgnn-msca
 cd qihgnn-msca
 code .
 ```
@@ -275,4 +277,4 @@ Step-by-step instructions: [`docs/DEPLOY.md`](docs/DEPLOY.md).
 
 ## Licences
 
-Fonts: SIL Open Font License (`web/public/fonts/OFL-*.txt`). Datasets are used under their own terms; check them before publishing any real scan. Choose a licence for the code before making the repository public.
+Code: MIT (see [LICENSE](LICENSE)). Trained model weights: CC BY-NC-SA 4.0, research and education only (see [MODEL_LICENSE.md](MODEL_LICENSE.md)). Fonts: SIL Open Font License (`web/public/fonts/OFL-*.txt`). Datasets are used under their own terms; check them before publishing any real scan.
